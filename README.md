@@ -4,9 +4,9 @@
 
 **Products people use. And pay for.**
 
-I'm a product maker in Jaipur, India. I design and build web and mobile products that carry real users and real money: a US trading app live on the App Store and Google Play, a trading platform, an AI newsroom with 16 agents in production, and sites that bring paying customers to small businesses. I run [HS](https://hansrajsaini.com), a one-person product studio, for founders in the US, UK and Europe.
+I'm a product maker in Jaipur, India. I design and build web and mobile products that carry real users and real money: a US trading app live on the App Store and Google Play, a trading platform, an AI newsroom with 16 agents in production, and sites that bring paying customers to small businesses. I run [HS](https://hansrajsaini.com), a one-person product studio, for business owners in India and founders abroad.
 
-[Website](https://hansrajsaini.com) · [Work](https://hansrajsaini.com/work) · [Services and prices](https://hansrajsaini.com/services) · [Send a brief](https://hansrajsaini.com/contact) · [LinkedIn](https://www.linkedin.com/in/hansrajsaini8149/) · [X](https://x.com/Hansraj32323520)
+[Website](https://hansrajsaini.com) · [Work](https://hansrajsaini.com/work) · [Services and prices](https://hansrajsaini.com/services) · [Send a brief](https://hansrajsaini.com/contact) · [LinkedIn](https://www.linkedin.com/in/hansrajsaini8149/) · [X](https://x.com/Hansraj32323520) · [Email](mailto:hello@hansrajsaini.com)
 
 ## Shipped, and in use
 
